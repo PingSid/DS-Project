@@ -1,0 +1,37 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.out
+a.out
+*.d
+maze_solver
+maze_solver.exe
+build/
+dist/
+
+# Debugging, profiling, and coverage output
+*.pdb
+*.ilk
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+core
+core.*
+vgcore.*
+*.stackdump
+*.dmp
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Local environment and log files
+.env
+*.log
